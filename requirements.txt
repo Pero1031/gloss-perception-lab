@@ -5,3 +5,11 @@ matplotlib
 openpyxl
 scikit-learn
 scipy
+
+# Optional, per script:
+#   normal_estimation, photo_gloss: diffusers, transformers, huggingface_hub, opencv-python-headless,
+#     and the MoGe repository (https://github.com/microsoft/MoGe) cloned into external/MoGe with utils3d_moge
+#   intrinsic_eval: the code of Careaga & Aksoy (academic use only) in external/ (see scripts/intrinsic_model.py),
+#     torchvision, timm, kornia, scikit-image, imageio, antialiased_cnns, beautifulsoup4
+#   stereo_matching: opencv-python
+#   rendering scripts (import bpy): Blender 4.5

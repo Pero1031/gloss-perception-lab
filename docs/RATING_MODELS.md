@@ -4,6 +4,8 @@ Models that predict the median human glossiness rating of the Serrano et al. (20
 materials × 9 shapes × 9 illuminations, ratings 1–7).
 
 ```powershell
+.\.venv\Scripts\python.exe -m src.train --dataset synthetic --epochs 5   # smoke test
+.\.venv\Scripts\python.exe -m src.train --dataset manifest --manifest data\serrano\manifest_sphere.csv --root data\serrano\images --size 128
 .\.venv\Scripts\python.exe -m scripts.highlight_cues --quantile 0.95 --out runs\highlight_cues\cues_q95.csv
 .\.venv\Scripts\python.exe -m scripts.cue_model --cues runs\highlight_cues\cues_q95.csv
 .\.venv\Scripts\python.exe -m scripts.rating_ceiling
